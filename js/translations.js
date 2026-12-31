@@ -1077,3 +1077,76 @@ Object.assign(window.TRANSLATIONS, {
     "ar": "جدار التضامن"
   }
 });
+
+Object.assign(window.TRANSLATIONS, {
+  "projects.k": {
+    "fr": "PROJETS SÉLECTIONNÉS / 05",
+    "en": "SELECTED PROJECTS / 05",
+    "ar": "مشاريع مختارة / 05"
+  },
+  "fact.projects": {
+    "fr": "Projets présentés",
+    "en": "Featured projects",
+    "ar": "مشاريع معروضة"
+  },
+  "maxis.title": {
+    "fr": "MAXIS — Robotique & expérience digitale",
+    "en": "MAXIS — Robotics & digital experience",
+    "ar": "MAXIS — الروبوتات والتجربة الرقمية"
+  },
+  "maxis.status": {
+    "fr": "Démo en ligne",
+    "en": "Live demo",
+    "ar": "عرض تجريبي على الإنترنت"
+  },
+  "maxis.desc": {
+    "fr": "Un site vitrine et une application web interactive dédiés au nettoyage intelligent. Le projet associe présentation de produits, parcours utilisateur et simulation du pilotage de robots autonomes.",
+    "en": "A showcase website and interactive web app for smart cleaning. The project combines product presentation, user experience and a simulation of autonomous robot control.",
+    "ar": "موقع تعريفي وتطبيق ويب تفاعلي للتنظيف الذكي، يجمعان بين عرض المنتجات وتجربة المستخدم ومحاكاة التحكم في الروبوتات المستقلة."
+  },
+  "maxis.features": {
+    "fr": "Interface trilingue, sélection des pièces, modes de nettoyage, programmation hebdomadaire et suivi de l’entretien. L’application est une démonstration avec des données d’exemple.",
+    "en": "Trilingual interface, room selection, cleaning modes, weekly schedules and maintenance tracking. The app is a demonstration using sample data.",
+    "ar": "واجهة بثلاث لغات، اختيار الغرف، أوضاع التنظيف، الجدولة الأسبوعية ومتابعة الصيانة. التطبيق عرض تجريبي يعتمد على بيانات نموذجية."
+  },
+  "maxis.site": {
+    "fr": "Visiter le site",
+    "en": "Visit website",
+    "ar": "زيارة الموقع"
+  },
+  "maxis.app": {
+    "fr": "Tester l’application",
+    "en": "Try the app",
+    "ar": "تجربة التطبيق"
+  },
+  "maxis.photo.site": {
+    "fr": "Site vitrine",
+    "en": "Showcase website",
+    "ar": "الموقع التعريفي"
+  },
+  "maxis.photo.app": {
+    "fr": "Pilotage du robot",
+    "en": "Robot dashboard",
+    "ar": "لوحة التحكم بالروبوت"
+  },
+  "maxis.photo.map": {
+    "fr": "Carte interactive",
+    "en": "Interactive map",
+    "ar": "خريطة تفاعلية"
+  },
+  "maxis.gallery": {
+    "fr": "Captures du projet MAXIS",
+    "en": "MAXIS project screenshots",
+    "ar": "لقطات مشروع MAXIS"
+  },
+  "maxis.close": {
+    "fr": "Fermer",
+    "en": "Close",
+    "ar": "إغلاق"
+  },
+  "maxis.tags": {
+    "fr": "Robotique · Web · UI/UX · Application interactive",
+    "en": "Robotics · Web · UI/UX · Interactive app",
+    "ar": "روبوتات · ويب · تجربة المستخدم · تطبيق تفاعلي"
+  }
+});
