@@ -1,0 +1,2 @@
+'use strict';
+const motion=matchMedia('(prefers-reduced-motion: no-preference)');if(motion.matches&&'IntersectionObserver'in window){document.documentElement.classList.add('motion');const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=`${(i%3)*65}ms`;observer.observe(el)});}

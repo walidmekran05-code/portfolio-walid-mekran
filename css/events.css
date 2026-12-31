@@ -1,0 +1,16 @@
+/* V5 — conferences and events */
+.events-intro{max-width:650px;margin-top:13px;font-size:1rem;color:var(--muted)}
+.events-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.event-card{display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:185px;padding:24px;overflow:hidden}
+.event-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:.78rem;font-weight:650;letter-spacing:.035em;color:var(--accent)}
+.event-icon{display:grid;place-items:center;width:38px;height:38px;flex-shrink:0;border:1px solid var(--line);border-radius:10px;background:#8881;color:var(--accent)}
+.event-copy h3{font-size:clamp(1.1rem,1.65vw,1.5rem);line-height:1.24;letter-spacing:-.035em;margin-bottom:9px;overflow-wrap:anywhere}
+.event-copy p{font-size:.9rem;line-height:1.5}
+.event-photos:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.event-photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:9px}
+@media(min-width:901px){.events-grid .event-card:nth-child(4),.events-grid .event-card:nth-child(5){min-height:185px}}
+@media(max-width:900px){.events-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.events-grid{grid-template-columns:1fr;gap:12px}.event-card{min-height:145px;padding:19px;gap:16px}.nav-links a{min-width:0;font-size:clamp(.45rem,1.42vw,.58rem);padding-inline:1px}.nav-links a span:last-child{max-width:100%;overflow:hidden;text-overflow:ellipsis}.events-intro{font-size:.92rem}}
+
+/* V6: GitHub project cards */
+.project-actions{display:flex;align-items:stretch;flex-wrap:wrap;gap:10px;width:100%;margin-top:18px}.project-content .project-actions .button{margin:0;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;white-space:normal}.github-project{border:1px solid var(--line,#555)}.github-project svg{flex:none}.repo-status{font-size:.65rem;text-transform:uppercase;letter-spacing:.09em;opacity:.75;margin:10px 0 6px;display:inline-flex;align-items:center;gap:7px}.repo-status:before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor;box-shadow:0 0 8px currentColor}.project-illustration{justify-content:center;text-align:center;background:radial-gradient(ellipse at 50% 40%,#ffffff12,transparent 75%);color:inherit}.illustration-inner{display:grid;justify-items:center;gap:10px;padding:20px;width:100%}.illustration-inner svg{width:min(60%,240px);height:auto;opacity:.7}.illustration-inner strong{font-size:clamp(.9rem,1.8vw,1.2rem)}.illustration-inner small{font-size:.73rem;opacity:.7}.dialog-repo{display:inline-flex;gap:8px;align-items:center;margin-top:20px}.project-card.compact .project-image{aspect-ratio:16/9}@media(max-width:450px){.project-actions .button{flex:1 1 100%}}
