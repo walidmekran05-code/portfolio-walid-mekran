@@ -1,4 +1,4 @@
-# WALID MEKRAN — Portfolio V3
+# WALID MEKRAN — Portfolio V15
 Version inspirée de l'enregistrement du 8 décembre 2026, adaptée au design monochrome initial. HTML, CSS et JavaScript natif, sans dépendances externes.
 
 ## Démarrer
@@ -37,3 +37,7 @@ Suppression des sections Organisations et Expérience / Terrain à la demande de
 
 ## V11
 Galerie Actions solidaires : six photos originales des journées de don du sang, dans la rubrique Engagement / Acts4Smiles. Agrandissement et navigation clavier, traductions FR/EN/AR. Les fichiers originaux sont dans assets/engagement/blood-donation/.
+
+## V15 — MAXIS
+
+Ajout du site vitrine et de la démonstration web MAXIS, avec trois captures réelles. La validation de Google Search Console reste incluse.
